@@ -56,6 +56,6 @@
   ],
   "dependencies": {
     "@interview-sdk/core": "workspace:*",
-    "openai": "^6.48.0"
+    "openai": "^7.0.0"
   }
 }
