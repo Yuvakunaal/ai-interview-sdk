@@ -55,7 +55,7 @@
     "adapter"
   ],
   "dependencies": {
-    "@elevenlabs/elevenlabs-js": "^2.58.0",
+    "@elevenlabs/elevenlabs-js": "^2.59.0",
     "@interview-sdk/core": "workspace:*"
   }
 }
