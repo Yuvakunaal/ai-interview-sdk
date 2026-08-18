@@ -56,7 +56,7 @@ jobs:
 
       - name: Create Release Pull Request or publish to npm
         if: steps.npm_token_check.outputs.present == 'true'
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           publish: pnpm release
         env:
